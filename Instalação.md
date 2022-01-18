@@ -1,7 +1,6 @@
-Para a instalação do projeto é necessário a implementação do [Jitpack](https://jitpack.io/#SrBlecaute01/InventoryHelper)
-para que possa ser adicionado em seu projeto como uma dependência.
+Para a instalação do projeto é necessário a implementação do Jitpack para que possa ser adicionado em seu projeto como uma dependência.
 
-Você pode obter as instruções de instalação diretamente do Jitpack [aqui](https://jitpack.io/#SrBlecaute01/InventoryHelper)
+Você pode obter as instruções de instalação diretamente do Jitpack [aqui](https://jitpack.io/#SrBlecaute01/InventoryHelper).
 
 ## Maven
 
