@@ -5,6 +5,8 @@ Você pode obter as instruções de instalação diretamente do Jitpack [aqui](h
 
 ## Maven
 
+![Snapshot](https://img.shields.io/jitpack/v/github/SrBlecaute01/InventoryHelper?label=Snapshots&color=lime_green)
+
 Adicionando o Jitpack como repositório no maven:
 
 ```xml
