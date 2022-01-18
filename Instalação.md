@@ -42,6 +42,6 @@ Adicionando o projeto como dependência no Gradle:
 
 ```gradle
 dependencies {
-    implementation 'com.github.SrBlecaute01:InventoryHelper:1.0'
+    implementation 'com.github.SrBlecaute01:InventoryHelper:{VERSION}'
 }
 ```
