@@ -78,28 +78,28 @@ public static boolean isBorder(int size, int slot) {
 Agora finalmente podemos construir o inventário e abri-lo para um jogador.
 
 ```java
-    @EventHandler
-    public void onDrop(PlayerDropItemEvent event) {
+@EventHandler
+public void onDrop(PlayerDropItemEvent event) {
 
-        List<ItemStack> border = new ArrayList<>();
+    List<ItemStack> border = new ArrayList<>();
 
-        // pegando a quantidade de itens na borda
-        int itemsSize = inventorySize <= 2 ? 0 : inventorySize * 9 - (inventorySize - 2) * 7;
-        // criando os itens da borda
-        for (int index = 0; index < itemsSize; index++) {
-            border.add(getRandomGlass());
-        }
-
-        // construindo o inventário
-        new InventoryBuilder<>("Random border", inventorySize)
-                // definindo a function que irá verificar se o slot é inválido
-                .withSkip(slot -> !isBorder(inventorySize, slot))
-                // definindo os items
-                .withItems(border, click -> event.getPlayer().sendMessage("§cVocê clicou em uma borda!"))
-                // construindo o inventário e abrindo para o jogador
-                .build(event.getPlayer());
-
+    // pegando a quantidade de itens na borda
+    int itemsSize = inventorySize <= 2 ? 0 : inventorySize * 9 - (inventorySize - 2) * 7;
+    // criando os itens da borda
+    for (int index = 0; index < itemsSize; index++) {
+        border.add(getRandomGlass());
     }
+
+    // construindo o inventário
+    new InventoryBuilder<>("Random border", inventorySize)
+            // definindo a function que irá verificar se o slot é inválido
+            .withSkip(slot -> !isBorder(inventorySize, slot))
+            // definindo os items
+            .withItems(border, click -> event.getPlayer().sendMessage("§cVocê clicou em uma borda!"))
+            // construindo o inventário e abrindo para o jogador
+            .build(event.getPlayer());
+
+}
 
 ```
 
