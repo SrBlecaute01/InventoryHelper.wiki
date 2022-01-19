@@ -108,3 +108,6 @@ public void onDrop(PlayerDropItemEvent event) {
     <br>
     <a href="" alt= "Inventário"> <img src="https://imgur.com/ql2bciU.png"></a>
 </p>
+
+
+Você pode ver o código completo deste exemplo clicando [aqui](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/examples/java/BorderInventoryExample.java)
