@@ -1,3 +1,5 @@
+# Maven
+
 ![Snapshot](https://img.shields.io/jitpack/v/github/SrBlecaute01/InventoryHelper?label=Snapshots&color=lime_green)
 
 Adicionando o Jitpack como repositório:
