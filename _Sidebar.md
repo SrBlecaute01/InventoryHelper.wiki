@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [Instalação](./Instalação)
-    * [Gradle](./Instalação%3A-Gradle)
     * [Maven](./Instalação%3A-Maven)
+    * [Gradle](./Instalação%3A-Gradle)
   * [Começando](./Começando)
   * [Paginação](./Paginação)
 

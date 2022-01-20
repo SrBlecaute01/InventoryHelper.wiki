@@ -9,6 +9,8 @@
     "order": [
       "Home.md",
       "Instalação.md",
+      "Instalação:-Maven.md",
+      "Instalação:-Gradle.md",
       "Começando.md",
       "Paginação.md"
     ]
