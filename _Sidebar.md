@@ -1,4 +1,6 @@
-## Introdução
+### Introdução
+
+***
 
  * [Home](./Home)
   * [Instalação](./Instalação)
@@ -6,7 +8,7 @@
     * [Gradle](./Instalação%3A-Gradle)
   * [Registrando](./Registrando)
 
-## Usando o InventoryHelper
+<h3>Usando o InventoryHelper</h3>
 
   * [Adicionando Bordas](./Adicionando-Bordas)
   * [Paginação](./Paginação)
