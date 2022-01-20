@@ -7,3 +7,5 @@ Para um objeto poder ser utilizado como parâmetro no `InventoryBuilder` é nece
 * [`InventoryItem`]()
 
 * [`InventorySlot`]()
+
+Itens que possuem referência a objetos podem ser obtidos novamente utilizando o método [`InventoryEvent#getObject()`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/event/InventoryEvent.java#L37) facilitando o desenvolvimento dos projetos.
