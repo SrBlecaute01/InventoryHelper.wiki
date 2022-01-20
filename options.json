@@ -7,7 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Início.md",
+      "Home.md",
       "Instalação.md",
       "Instalação:-Maven.md",
       "Instalação:-Gradle.md",
