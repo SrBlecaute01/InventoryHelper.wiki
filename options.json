@@ -2,7 +2,7 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "{{{subitems}}}\n"
+    "category-1": "{{{subitems}}}\n\n\n"
   },
   "rules": {
     "exclude": [],
@@ -16,7 +16,7 @@
     ]
   },
   "separator": ":",
-  "linkTemplate": "./%s\\n\\n",
+  "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
   "menuOnly": true
