@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Instalação](./Instalação)
-  * [Començando](./Començando)
+  * [Começando](./Começando)
   * [Paginação](./Paginação)
 
 
