@@ -37,7 +37,7 @@ O conjunto de métodos do InventoryBuilder tem a função de configurar seus ite
 
 * [`withSkip(Function<Integer, Boolean> skip)`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/InventoryBuilder.java#L121): O método 
 
-* [`withItem(int slot, ItemStack itemStack, ItemCallback<T> callBack)`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/InventoryBuilder.java#L135): Esse método definirá o item no inventário, não sendo afetado pelo `withSkip`.
+* [`withItem(int slot, ItemStack itemStack, ItemCallback<T> callBack)`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/InventoryBuilder.java#L135): Esse método definirá o item no inventário e não será afetado pelo método de withSkip.
 
 * [`withItems(List<ItemStack> items, ItemCallback<T> callBack)`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/InventoryBuilder.java#L152): Esse método é o que definirá se o inventário poderá ser paginado ou não, além disso, tem a função de inserir uma lista de items para formatação.
 
