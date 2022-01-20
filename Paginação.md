@@ -31,7 +31,7 @@ O conjunto de métodos do InventoryBuilder tem a função de configurar seus ite
 
 * [`withExit(int exit)`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/InventoryBuilder.java#L99): No caso deste método, ao contrário do `withStart`, ele identificará até qual slot os seus itens poderão ser postos. 
 
-> **Note**: O slot inserido no método é excludente, ou seja, os itens somente serão postos até o slot anterior.
+> Note: O slot inserido no método é excludente, ou seja, os itens somente serão postos até o slot anterior.
 
 * [`withPageSize(int size)`](https://github.com/SrBlecaute01/InventoryHelper/blob/master/src/main/java/br/com/blecaute/inventory/InventoryBuilder.java#L77): O uso deste método definirá a quantidade de objetos que poderão ser colocados em cada inventário.
 
