@@ -1,3 +1,4 @@
+### Introdução 
 
  * [Home](./Home)
   * [Instalação](./Instalação)
@@ -5,7 +6,7 @@
     * [Gradle](./Instalação%3A-Gradle)
   * [Registrando](./Registrando)
 
-### Usando o InventoryHelper
+### Como usar
 
   * [Adicionando Bordas](./Adicionando-Bordas)
   * [Paginação](./Paginação)
