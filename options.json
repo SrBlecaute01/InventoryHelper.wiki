@@ -2,7 +2,7 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "{{{subitems}}}\n\n\n"
+    "category-1": "{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [],
@@ -12,7 +12,7 @@
       "Instalação:-Maven.md",
       "Instalação:-Gradle.md",
       "Registrando.md",
-      "Paginação.md"
+      "Adicionando-Bordas.md"
     ]
   },
   "separator": ":",
